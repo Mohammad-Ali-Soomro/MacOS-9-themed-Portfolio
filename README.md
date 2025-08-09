@@ -1,5 +1,7 @@
 # MacOS 9 Themed Portfolio
 
+![CI](https://github.com/Mohammad-Ali-Soomro/MacOS-9-themed-Portfolio/actions/workflows/ci.yml/badge.svg)
+
 A retro-styled personal portfolio mimicking the classic Mac OS 9 look & feel, built with React, Vite, Tailwind CSS 4, and subtle motion effects via Framer Motion.
 
 > Retro window chrome, pixel-era aesthetics, and smooth modern performance.
@@ -11,6 +13,17 @@ A retro-styled personal portfolio mimicking the classic Mac OS 9 look & feel, bu
 - Tailwind CSS utility styling (v4)
 - Framer Motion animations
 - Iconography via lucide-react & react-icons
+
+## Screenshots
+> Add screenshots or GIFs in `docs/` and reference them here.
+- Placeholder: Classic window layout
+- Placeholder: About dialog
+
+```
+/docs/
+  screenshot-home.png
+  screenshot-windows.png
+```
 
 ## Tech Stack
 | Layer        | Tech |
@@ -93,7 +106,7 @@ Typical static hosting options:
 Open a PR or issue with enhancement ideas. Keep the retro aesthetic consistent.
 
 ## License
-Not yet specified. Add a license file (e.g., MIT) to clarify usage rights.
+Released under the [MIT License](LICENSE).
 
 ## Acknowledgements
 Inspired by classic Macintosh UI design guidelines.
